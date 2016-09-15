@@ -4,7 +4,7 @@
 
 **Put together, what belongs together** YaWK bundles Bootstrap, jQuery, AdminLTE, FontAwesome and much more of your favourite "daily use" web(open)sourceware.
 
-**Responsive Bootstrap Design as a matter of quality**
+**Responsive design as a matter of quality**
 The Frontend, as well as the backend is 100% responsive designed. It does not matter if you are looking it on a handheld device or a computer - it always looks brilliant. Tested with more than 800 cell phones, tablets, computers and browser combinations.
 
 **Open Source Bundle** 
