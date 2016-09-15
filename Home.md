@@ -1,6 +1,6 @@
 # Welcome to the yawk-cms wiki!
 ### YaWK = Yet another WebKit
-**What is this?** A free, new **Open-Source-Bundle** solution to build, design and operate any modern webpage or web-app. It's designed to be slick, fast and stable. Steady in development, to get rock-solid.
+**What is this?** A free, new **Open-Source-Bundle** solution **CMS** to build, design and operate any modern webpage or web-app. Designed to be slick, fast and reliable. Steady in development.
 
 **Put together, what belongs together** YaWK bundles Bootstrap, jQuery, AdminLTE, FontAwesome and much more of your favourite "daily use" web(open)sourceware into a new atop overall CMS.
 
