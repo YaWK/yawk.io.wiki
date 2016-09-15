@@ -2,7 +2,10 @@
 ### YaWK = Yet another WebKit
 **What is this?** A new free, open-source solution to build, design and operate any modern webpage or web-app. It's designed to be slick, fast and stable. 
 
-**A matter of quality**
+**Put together, what belongs together** YaWK bundles Bootstrap, jQuery, AdminLTE, FontAwesome and much more of your favourite "daily use" web(open)sourceware.
+
+**Responsive Bootstrap Design as a matter of quality**
 The Frontend, as well as the backend is 100% responsive designed. It does not matter if you are looking it on a handheld device or a computer - it always looks brilliant. Tested with more than 800 cell phones, tablets, computers and browser combinations.
 
-**Put together, what belongs together** YaWK bundles Bootstrap, jQuery, AdminLTE, FontAwesome and much more of your favourite "daily use" web(open)sourceware. It bundles the best jQuery Plugins and other great open source software to be the best positioned tool that you can find right now. At least, it tries to - because it's yet another webkit... 
+**Open Source Bundle** 
+It bundles the best jQuery Plugins and other great open source software to be the best positioned tool that you can find right now. At least, it tries to - because it's yet another webkit... 
