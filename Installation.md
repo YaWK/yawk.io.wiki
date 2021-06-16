@@ -14,10 +14,12 @@ _or (most common)_
 If the server is correctly configured, you will see step 1 of 5 of the setup process. <br>
 The setup guides you through 5 steps, the installation process is pretty self-explanatory.
 
-If you got an error 500, check, if your server is proper configured. To work correctly, you need +FollowSymLinks or at least +SymLinksIfOwnerMatch enabled. If you still get an ERROR 500, try ifownermatch (slower) and/or ask your webhoster to enable mod_rewrite + symlinks
-
 **Minimum Server / Webhosting Requirements:**
 PHP 5.6+ (PHP 7 recommended)
 MySQL 5.x
 Apache 2.x Webserver
 MOD_REWRITE enabled
+
+### Troubleshooting ###
+>**Error 500**
+If you got an error 500, check, if your server is proper configured. To work correctly, you need the apache module mod_rewrite enabled. +FollowSymLinks or at least +SymLinksIfOwnerMatch can be enabled, if allowed. If you still get an ERROR 500, review your .htaccess file, try ifownermatch (slower) and/or ask your webhoster to help you to enable mod_rewrite + symlinks
