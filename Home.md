@@ -10,4 +10,4 @@ The frontend, as well as the backend is 100% responsive designed. It does not ma
 **Easy Boostrap customization.**
 Change the **most important** Bootstrap settings comfortable with a few clicks. **Typography, Navbars, Forms, Buttons, Colors...** The times where you needed to search, find and replace some 8000+ lines of CSS files just to change a few settings are gone. Now you can do it fluid - and keep your workflow. Save your own bootstrap design as new theme with a few clicks.
 
-**[try it now and see the DEMO @ http://yawk.website](http://yawk.website)**
+**[try it now and see the DEMO @ http://yawk.io](http://yawk.io)**
