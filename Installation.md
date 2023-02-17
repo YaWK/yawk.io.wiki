@@ -23,3 +23,6 @@ MOD_REWRITE enabled
 ### Troubleshooting ###
 >**Error 500**
 If you got an error 500, check, if your server is proper configured. To work correctly, you need the apache module mod_rewrite enabled. +FollowSymLinks or at least +SymLinksIfOwnerMatch can be enabled, if allowed. If you still get an ERROR 500, review your .htaccess file, try ifownermatch (slower) and/or ask your webhoster to help you to enable mod_rewrite + symlinks
+
+>**Other Errors during Installation**
+There is an issue, if you encounter any troubles installing yawk, you may describe your problem here: https://github.com/YaWK/yawk.io/issues/373 
